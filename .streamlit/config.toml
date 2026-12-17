@@ -1,0 +1,32 @@
+[theme]
+base = "light"
+primaryColor = "#B42335"
+backgroundColor = "#FFFDFC"
+secondaryBackgroundColor = "#F9EDE8"
+textColor = "#341923"
+font = "sans serif"
+baseFontSize = 18
+chartCategoricalColors = ["#862B51", "#C26A1A", "#B42335", "#28734C"]
+
+[theme.light]
+primaryColor = "#B42335"
+backgroundColor = "#FFFDFC"
+secondaryBackgroundColor = "#F9EDE8"
+textColor = "#341923"
+linkColor = "#9D2034"
+borderColor = "#DCB4AF"
+dataframeHeaderTextColor = "#341923"
+chartCategoricalColors = ["#862B51", "#C26A1A", "#B42335", "#28734C"]
+
+[theme.dark]
+primaryColor = "#F17B88"
+backgroundColor = "#211116"
+secondaryBackgroundColor = "#351B23"
+textColor = "#FFF3EC"
+linkColor = "#FF9EA8"
+borderColor = "#74404B"
+dataframeHeaderTextColor = "#FFF3EC"
+chartCategoricalColors = ["#D66C91", "#E7A451", "#F17B88", "#73C49A"]
+
+[browser]
+gatherUsageStats = false
